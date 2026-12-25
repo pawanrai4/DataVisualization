@@ -94,7 +94,3 @@ The complete project files, including the dataset, cleaned data, Jupyter Noteboo
 
 This activity demonstrates how different visualization tools can be used to analyze and present the same dataset. Matplotlib, Seaborn, and Tableau provide different capabilities for data visualization. The benchmarking results show that Matplotlib was faster than Seaborn in the tested experiment, while Tableau provides useful interactive visualization features.
 
- 
-**Student Name:** ____________________  
-**Roll Number:** ____________________  
-**Institution:** ____________________
